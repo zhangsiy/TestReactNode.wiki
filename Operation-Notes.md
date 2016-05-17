@@ -1,7 +1,8 @@
 ## .Net
-### WebAPI via OWIN on .Net Core running on Linux
+### WebAPI via ASP.Net Core running on Linux
+* In rc2, no more DNX and DNVM, and everything goes from the single tool set, .Net CLI.
 
-### Deploy the OWIN hosted WebAPI via Docker
+### Deploy via Docker
 
 ### Hookup S3 storage
 
