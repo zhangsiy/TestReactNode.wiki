@@ -25,6 +25,17 @@
 
 ***
 
-
 ## Java
 ### Replicate the above with Spring Boot
+
+*** 
+
+## AWS
+### AWS CLI
+* Require Python and pip
+* "aws configuration" setup user credential and region
+* Edit "~/.aws/credentials" to setup a profile to use
+  * ```[adminuser]
+       aws_access_key_id = adminuser access key ID
+       aws_secret_access_key = adminuser secret access key
+       region = aws-region```
