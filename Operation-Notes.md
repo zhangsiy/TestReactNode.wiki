@@ -44,6 +44,25 @@
 
 ### AWS Lambda
 * Lambda functions themselves cannot be invoked as Rest endpoints. This is achieved via AWS API Gateway.
-* Tutorial: http://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https-example.html 
-* Create function package
-** Need to zip
+* Setup steps:
+  * Tutorial: http://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https-example.html 
+  * Code the function
+    * Need to implement the "handler" function, which takes in an "event" as argument, that is expected for user to pass in the operation and target data for the function to know what and how to execute.
+  * Create function code package
+    * Need to zip
+  * Need to have a IAM role that allows Lambda and any resource access (E.g. DynamoDB)
+  * Can then create the Lambda function with AWS Console
+  * Then use the Console to test the function
+  ** Make sure the test payload matches the expectation of the "event" in the function
+
+### AWS API Gateway
+* This is to setup the "interface"/"gateway" to map external needs (e.g. Restful resource operations) to internal representations (e.g. Lambda Functions or any other facility, such as serve as a HTTP proxy)
+* Setup steps:
+  * Tutorial: http://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https-example-configure-event-source.html
+  * Use the AWS console to create the API 
+  * Then create a resource (in case of Rest API)
+  * Now create methods on the resource
+  * For Lambda integration
+    * Select Lambda type, and enter the corresponding Lambda function name
+  * For now the method defaults to not have any authorization, and in production, this needs to be configured: key pair or AWS role based.
+   
