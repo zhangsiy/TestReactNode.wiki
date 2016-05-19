@@ -35,7 +35,15 @@
 * Require Python and pip
 * "aws configuration" setup user credential and region
 * Edit "~/.aws/credentials" to setup a profile to use
-  * ```[adminuser]
-       aws_access_key_id = adminuser access key ID
-       aws_secret_access_key = adminuser secret access key
-       region = aws-region```
+```python
+   [adminuser]
+   aws_access_key_id = adminuser access key ID
+   aws_secret_access_key = adminuser secret access key
+   region = aws-region
+```
+
+### AWS Lambda
+* Lambda functions themselves cannot be invoked as Rest endpoints. This is achieved via AWS API Gateway.
+* Tutorial: http://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https-example.html 
+* Create function package
+** Need to zip
