@@ -65,4 +65,8 @@
   * For Lambda integration
     * Select Lambda type, and enter the corresponding Lambda function name
   * For now the method defaults to not have any authorization, and in production, this needs to be configured: key pair or AWS role based.
+  * Set both the API response and integration response content type to application/json
+  * Now deploy the new API by choosing deploy from the Actions menu
+    * Select the correct stage to deploy to
+
    
