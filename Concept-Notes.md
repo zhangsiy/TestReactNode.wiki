@@ -30,6 +30,20 @@ An index is an on-disk structure associated with a table or view that speeds ret
 Both clustered and nonclustered indexes can be unique. This means no two rows can have the same value for the index key. Otherwise, the index is not unique and multiple rows can share the same key value. For more information, see Create Unique Indexes.
 Indexes are automatically maintained for a table or view whenever the table data is modified.
 
+### AWS Vs OpenStack
+* AWS
+  * Public Cloud
+  * All hardware/capacity are provided by Amazon
+  * SLA 99.95%
+  * Better for geographical distributed customer base: AWS has more data centers
+  * To carve out dedicated computational power for a group of users: VPC
+* OpenStack
+  * Private Cloud
+  * Framework on top of private date center
+  * SLA depends on IT team
+  * Better for performance needs: full control over computing capacity allocation
+  * Better support for segregation: Can easily specify the resource allocation on project/user-group basis.
+ 
 ### AWS
 #### VPC
 * Amazon Virtual Private Cloud (VPC) is a commercial cloud computing service that provides users a virtual private cloud, by "provision[ing] a logically isolated section of Amazon Web Services (AWS) Cloud".
