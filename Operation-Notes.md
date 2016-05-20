@@ -75,4 +75,6 @@
   * You can accomplish the above things without having to introduce a server-side application component that you need to manage or that could introduce increased latency. Even a lightweight Lambda function that calls a single AWS service API is code that you do not need to create or maintain if you use API Gateway directly as an AWS service proxy.
 * Useful articles:
   * https://aws.amazon.com/blogs/compute/using-amazon-api-gateway-as-a-proxy-for-dynamodb/
-  * http://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-s3.html   
+  * http://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-s3.html
+* Useful use cases in the near future:
+  * Create Restful proxy to S3   
