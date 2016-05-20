@@ -54,8 +54,15 @@ Indexes are automatically maintained for a table or view whenever the table data
 ### Terms
 #### IoT - Internet of Things
 * The internet of things (IoT) is the network of physical objects—devices, vehicles, buildings and other items—embedded with electronics, software, sensors, and network connectivity that enables these objects to collect and exchange data.
+
 #### XSS
 * Cross-site scripting
   * The target site allows direct display/replay of user-entered contents on its pages
   * So that users can type in HTML content (e.g. in a search box or a comment box), with script tags, and when the page load, the script will get ran. 
   * So now when a victim land on the page or execute a link containing the script tags, the program get ran could steal the authentication information (cookie or from request header, the authorization bearer), and send that to the attacker.
+
+#### JWT
+* Json Web Token
+* https://jwt.io/introduction/ 
+* <img src="https://cdn.auth0.com/content/jwt/jwt-diagram.png" width="600">
+* Auth0 is based on JWT 
