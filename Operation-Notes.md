@@ -80,4 +80,13 @@
   * https://aws.amazon.com/blogs/compute/using-amazon-api-gateway-as-a-proxy-for-dynamodb/
   * http://docs.aws.amazon.com/apigateway/latest/developerguide/integrating-api-with-aws-services-s3.html
 * Useful use cases in the near future:
-  * Create Restful proxy to S3   
+  * Create Restful proxy to S3
+* Authentication
+  * Use API Key
+    * http://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-api-keys.html
+    * Once API key is created and associated with the resource/stage, add to request header a "x-api-key" field with the API Key. 
+  * Use IAM roles/users
+    * http://docs.aws.amazon.com/apigateway/latest/developerguide/permissions.html
+  * Use Custom authorization
+    * [How does custom authorization work](http://docs.aws.amazon.com/apigateway/latest/developerguide/use-custom-authorizer.html)
+    * [Auth0 for AWS API Gateway](https://auth0.com/docs/integrations/aws-api-gateway/part-1)   
