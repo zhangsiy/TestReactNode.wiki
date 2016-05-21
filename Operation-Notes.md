@@ -90,3 +90,7 @@
   * Use Custom authorization
     * [How does custom authorization work](http://docs.aws.amazon.com/apigateway/latest/developerguide/use-custom-authorizer.html)
     * [Auth0 for AWS API Gateway](https://auth0.com/docs/integrations/aws-api-gateway/part-1)   
+
+### CloudFront
+* Cache Policy
+** Default to 24 hours, but respect cache controls in origin's response header 
