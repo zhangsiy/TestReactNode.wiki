@@ -93,4 +93,5 @@
 
 ### CloudFront
 * Cache Policy
-** Default to 24 hours, but respect cache controls in origin's response header 
+** Default to 24 hours, but respect cache controls in origin's response header
+** [CloudFront Expiration Policy](http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html#ExpirationDownloadDist) 
