@@ -95,3 +95,9 @@
 * Cache Policy
   * Default to 24 hours, but respect cache controls in origin's response header
   * [CloudFront Expiration Policy](http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html#ExpirationDownloadDist) 
+* With S3
+  * Update on S3 object does not automatically trigger invalidation on CloudFront
+  * There are ways to do this, but invalidation costs money
+  * 2 Options:
+    * Somehow set cache control headers to all objects on bucket. This benefits browsers also, but there does not seem to be an official way (3rd party has tools) to do it. 
+    * Do not allow mutate of S3 objects, always create new, and better versioned, objects, where possible. 
