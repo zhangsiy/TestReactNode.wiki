@@ -80,3 +80,8 @@ Indexes are automatically maintained for a table or view whenever the table data
   * In ASP.NET MVC applications it's global.asax and a custom IControllerFactory
   * In WPF applications it's the Application.OnStartup method
   * In WCF it's a custom ServiceHostFactory
+
+#### Reverse Proxy
+* In computer networks, a reverse proxy is a type of proxy server that retrieves resources on behalf of a client from one or more servers. These resources are then returned to the client as though they originated from the proxy server itself.
+* While a forward proxy acts as an intermediary for its associated clients to contact any server, a reverse proxy acts as an intermediary for its associated servers to be contacted by any client.
+* Quite often, popular web servers have also some reverse-proxying functionality, acting as shields for application frameworks with weaker HTTP capabilities
