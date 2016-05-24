@@ -66,3 +66,17 @@ Indexes are automatically maintained for a table or view whenever the table data
 * https://jwt.io/introduction/ 
 * <img src="https://cdn.auth0.com/content/jwt/jwt-diagram.png" width="600">
 * Auth0 is based on JWT 
+
+### Random Topics
+#### Composition Root
+* Quotes from [Mark Seemann's Blog](http://blog.ploeh.dk/2011/07/28/CompositionRoot/)
+* The only place where the entire dependency injection graph is built
+* As close as possible to the application's entry point.
+* A Composition Root is a (preferably) unique location in an application where modules are composed together.
+* **Only applications should have Composition Roots. Libraries and frameworks shouldn't.**
+* A DI Container should only be referenced from the Composition Root. All other modules should have no reference to the container.
+* Example places to have the composition root
+  * In console applications it's the Main method
+  * In ASP.NET MVC applications it's global.asax and a custom IControllerFactory
+  * In WPF applications it's the Application.OnStartup method
+  * In WCF it's a custom ServiceHostFactory
