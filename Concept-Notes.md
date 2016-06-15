@@ -85,3 +85,20 @@ Indexes are automatically maintained for a table or view whenever the table data
 * In computer networks, a reverse proxy is a type of proxy server that retrieves resources on behalf of a client from one or more servers. These resources are then returned to the client as though they originated from the proxy server itself.
 * While a forward proxy acts as an intermediary for its associated clients to contact any server, a reverse proxy acts as an intermediary for its associated servers to be contacted by any client.
 * Quite often, popular web servers have also some reverse-proxying functionality, acting as shields for application frameworks with weaker HTTP capabilities
+
+### Common Terms
+#### ACID
+* In computer science, ACID (Atomicity, Consistency, Isolation, Durability) is a set of properties of database transactions.
+
+#### SOLID
+* In computer programming, SOLID (single responsibility, open-closed, Liskov substitution, interface segregation and dependency inversion) is a mnemonic acronym introduced by Michael Feathers for the "first five principles" named by Robert C. Martin in the early 2000s that stands for five basic principles of object-oriented programming and design.
+  * S = Single responsibility principle
+    * a class should have only a single responsibility (i.e. only one potential change in the software's specification should be able to affect the specification of the class)
+  * O = Open/closed principle
+    * “software entities … should be open for extension, but closed for modification.”
+  * L = Liskov substitution principle
+    * “objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program.” See also design by contract.
+  * I = Interface segregation principle
+    * “many client-specific interfaces are better than one general-purpose interface.”[8]
+  * D = Dependency inversion principle
+    * one should “Depend upon Abstractions. Do not depend upon concretions.”[8]
