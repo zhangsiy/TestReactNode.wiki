@@ -2,6 +2,10 @@
 ### ASP.Net Core running on Linux
 * In rc2, no more DNX and DNVM, and everything goes from the single tool set, .Net CLI.
 * Self-host via [Kestrel](https://docs.asp.net/en/latest/fundamentals/servers.html#kestrel)
+* Install .Net Core
+  * https://www.microsoft.com/net/core
+* Develop with VS Code on Linux/Mac
+  * https://docs.asp.net/en/latest/tutorials/your-first-mac-aspnet.html
 
 ### Asp.Net 5 with Auth0
 * [Auth0 Sample Project](https://github.com/auth0/auth0-aspnetcore/tree/master/examples) 
