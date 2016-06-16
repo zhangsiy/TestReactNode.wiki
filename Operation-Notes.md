@@ -22,6 +22,8 @@
 
 ### Setup search via ElasticSearch
 
+### Proxy to ElasticSearch via CloudFront
+
 ### Hookup Authentication via Auth0
 
 ### Try out C# 6.0 features
