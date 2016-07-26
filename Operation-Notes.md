@@ -35,6 +35,8 @@
 ### Setup Nginx as reverse proxy for Kestrel
 * http://druss.co/2015/06/asp-net-5-kestrel-nginx-web-server-on-linux/
 
+### Try out bi-directional communication via SignalR
+
 ***
 
 ## Java
