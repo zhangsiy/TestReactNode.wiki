@@ -102,9 +102,13 @@ Indexes are automatically maintained for a table or view whenever the table data
   * Collection of Value Types and Entities
   * Cluster of objects that are treated as one in the eyes of updates
   * Changes on any part of an aggregate should be guarded with transactional integrity
+  * Take care persistence of fellow encapsulated objects
+  * Cascade updates and deletions throughout the graph
+  * Access to ecapsulated objects always through navigation 
 * Aggregate Roots
   * The only one representative of an aggregate, where the world interact with.
   * World cannot directly interact with any objects of an aggregate other than the root
+
 
 ### Random Topics
 #### Composition Root
