@@ -78,10 +78,13 @@ Indexes are automatically maintained for a table or view whenever the table data
     * Object Oriented 
     * Domain Model Entities
       * Only factories, private setters, no public constructors, value types, aggregates
-      * Anemic model is sometimes seen here
+      * Anemic model is sometimes seen here. Considered an anti-pattern
   * Domain Services
     * Mainly handles persistence
     * Cross aggregates needs
+    * Invoke infrastructure services, such as sending emails
+    * Comes from business requirements
+    * Approved by domain experts
 * Infrastructure
   * Persistence (Data Store)
   * Security
@@ -104,11 +107,19 @@ Indexes are automatically maintained for a table or view whenever the table data
   * Changes on any part of an aggregate should be guarded with transactional integrity
   * Take care persistence of fellow encapsulated objects
   * Cascade updates and deletions throughout the graph
-  * Access to ecapsulated objects always through navigation 
+  * Access to encapsulated objects always through navigation
+  * Repository and Aggregate is 1-1 
 * Aggregate Roots
   * The only one representative of an aggregate, where the world interact with.
   * World cannot directly interact with any objects of an aggregate other than the root
-
+* CQRS
+  * Command
+    * Stack still can use the 4-layer architecture, but is only from top down
+    * Though the Domain layer implementation is completely different from traditional
+  * Query
+    * Stack will not have Application and Domain layers, instead, just focus on data access and DTOs
+  * Benefits
+    * Scalability. Since read and write concerns are now separated, optimization can be done with more freedom and focus
 
 ### Random Topics
 #### Composition Root
