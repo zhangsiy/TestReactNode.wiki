@@ -75,11 +75,13 @@ Indexes are automatically maintained for a table or view whenever the table data
   * View Models
 * Domain 
   * Domain Models
+    * Object Oriented 
     * Domain Model Entities
-      * Only factories, private setters, no public constructors
-      * Anemic model is sometimes seens here
+      * Only factories, private setters, no public constructors, value types, aggregates
+      * Anemic model is sometimes seen here
   * Domain Services
     * Mainly handles persistence
+    * Cross aggregates needs
 * Infrastructure
   * Persistence (Data Store)
   * Security
@@ -87,6 +89,16 @@ Indexes are automatically maintained for a table or view whenever the table data
   * IoC (Inversion of Control)
   * Caching
   * Network
+* Aggregates
+  * Collection of Value Types and Entities
+  * Value Types
+    * Fully defined by its properties
+    * Immutable 
+    * No need for uniqueness 
+  * Entities 
+    * Need uniqueness
+    * Need ID attribute to ensure uniqueness
+    * Has both data and behavior/methods
 
 ### Random Topics
 #### Composition Root
