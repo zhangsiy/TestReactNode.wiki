@@ -67,6 +67,27 @@ Indexes are automatically maintained for a table or view whenever the table data
 * <img src="https://cdn.auth0.com/content/jwt/jwt-diagram.png" width="600">
 * Auth0 is based on JWT 
 
+### DDD (Domain Driven Design)
+#### Layers
+* Presentation
+* Application
+  * Application Services
+  * View Models
+* Domain 
+  * Domain Models
+    * Domain Model Entities
+      * Only factories, private setters, no public constructors
+      * Anemic model is sometimes seens here
+  * Domain Services
+    * Mainly handles persistence
+* Infrastructure
+  * Persistence (Data Store)
+  * Security
+  * Logging & Tracing
+  * IoC (Inversion of Control)
+  * Caching
+  * Network
+
 ### Random Topics
 #### Composition Root
 * Quotes from [Mark Seemann's Blog](http://blog.ploeh.dk/2011/07/28/CompositionRoot/)
