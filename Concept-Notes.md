@@ -89,16 +89,22 @@ Indexes are automatically maintained for a table or view whenever the table data
   * IoC (Inversion of Control)
   * Caching
   * Network
+* Value Types
+  * Fully defined by its properties
+  * Immutable 
+  * No need for uniqueness 
+* Entities 
+  * Need uniqueness
+  * Need ID attribute to ensure uniqueness
+  * Has both data and behavior/methods
+  * No persistence
 * Aggregates
   * Collection of Value Types and Entities
-  * Value Types
-    * Fully defined by its properties
-    * Immutable 
-    * No need for uniqueness 
-  * Entities 
-    * Need uniqueness
-    * Need ID attribute to ensure uniqueness
-    * Has both data and behavior/methods
+  * Cluster of objects that are treated as one in the eyes of updates
+  * Changes on any part of an aggregate should be guarded with transactional integrity
+* Aggregate Roots
+  * The only one representative of an aggregate, where the world interact with.
+  * World cannot directly interact with any objects of an aggregate other than the root
 
 ### Random Topics
 #### Composition Root
