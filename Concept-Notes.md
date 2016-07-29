@@ -113,6 +113,8 @@ Indexes are automatically maintained for a table or view whenever the table data
   * The only one representative of an aggregate, where the world interact with.
   * World cannot directly interact with any objects of an aggregate other than the root
 * CQRS
+  * Separate the concerns of Commands and Queries
+    * Often ends up with write line of code in one assembly, and read line of code in another.
   * Command
     * Stack still can use the 4-layer architecture, but is only from top down
     * Though the Domain layer implementation is completely different from traditional
