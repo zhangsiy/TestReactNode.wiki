@@ -122,6 +122,11 @@ Indexes are automatically maintained for a table or view whenever the table data
     * Stack will not have Application and Domain layers, instead, just focus on data access and DTOs
   * Benefits
     * Scalability. Since read and write concerns are now separated, optimization can be done with more freedom and focus
+* Event Sourcing
+** Bus
+** Saga
+** Event Replay
+*** This is not to replay the commands, this is just to look into the event data logged, and try to read/project them out to produce the final/current state of the aggregate
 
 ### Random Topics
 #### Composition Root
