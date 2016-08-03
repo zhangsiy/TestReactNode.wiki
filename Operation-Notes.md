@@ -112,3 +112,40 @@
   * 2 Options:
     * Somehow set cache control headers to all objects on bucket. This benefits browsers also, but there does not seem to be an official way (3rd party has tools) to do it. 
     * Do not allow mutate of S3 objects, always create new, and better versioned, objects, where possible. 
+
+## Mobile
+### React Native 
+* Develop with the support of ExponentJs
+  * Editor setup
+    * Use Atom
+    * Install the base "Linter" package
+    * Install the "linter-eslint" package
+  * Dev environment setup
+    * Requires Mac to have smooth support for both Android and IOS
+    * Go to exponentjs.com and download its XDE
+    * On your mobile device, go to the corresponding application store and install Exponent-Js' APP
+    * Go to ngrok.com, and download the tool, which is to allow exposing localhost to external for testing.
+    * Install ios simulator
+      * Install Xcode from App Store
+      * Next, open up Xcode, go to preferences and click the Components tab, install a simulator (I used ios 9.0)
+    * Install android simulator
+      * Follow the Genymotion Installation guide, and choose the Basic Plan, which is free
+      * It seems that "Start On Andriod" directlt from the Exponent XDE does not work.
+        * Try downloading the lastest Exponent APP APK (I was able to get one from apkpure.com)
+        * Drag the apk file to the Andriod enulator window to get it installed
+        * Open Exponent APP, and in the browse address bar, type in the link advertised on the XDE window.
+        * From this point on, you could simply refresh the page to load the updated APP.
+    * Have node-js and npm ready in the development environment
+    * Once checked out the project's source code, run npm install to install all dependencies from the package.json
+* React Native Notes
+  * Full documenation: https://facebook.github.io/react-native/docs/getting-started.html
+  * Code is (mostly) cross-platform, but need per-platform configuration to package/build
+  * Starting v0.28, React Native support a built-in type "ActivityIndicator" to implement spinner, but this is not currently compatible with some components in ExponentJs
+  * Press-and-hold behavior, there is no built in type for it, but can be implemented
+    * http://browniefed.com/blog/react-native-press-and-hold-button-actions/
+  * To make Web API calls, use the "fetch" facility
+    * https://facebook.github.io/react-native/docs/network.html
+    * Returns promises, which can be handled the normal way, i.e. with ".then(successHandler, errorHandler)"
+  * To get current location
+    * Use navigator.geolocation.getCurrentPosition
+    * https://facebook.github.io/react-native/docs/geolocation.html
