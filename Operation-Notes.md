@@ -1,6 +1,9 @@
+[.Net](#net)
+[Java](#java)
+[AWS](#aws)
 [Mobile](#mobile)
 
-## .Net
+## <a name="net"></a>.Net
 ### ASP.Net Core running on Linux
 * In rc2, no more DNX and DNVM, and everything goes from the single tool set, .Net CLI.
 * Self-host via [Kestrel](https://docs.asp.net/en/latest/fundamentals/servers.html#kestrel)
@@ -41,12 +44,12 @@
 
 ***
 
-## Java
+## <a name="java"></a>Java
 ### Replicate the above with Spring Boot
 
 *** 
 
-## AWS
+## <a name="aws"></a>AWS
 ### AWS CLI
 * Require Python and pip
 * "aws configuration" setup user credential and region
