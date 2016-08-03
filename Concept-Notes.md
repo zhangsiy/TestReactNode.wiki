@@ -127,6 +127,10 @@ Indexes are automatically maintained for a table or view whenever the table data
 ** Saga
 ** Event Replay
 *** This is not to replay the commands, this is just to look into the event data logged, and try to read/project them out to produce the final/current state of the aggregate
+* Types of subscription to event
+** Volatile 
+** Catch-up
+** Persistent
 
 ### Random Topics
 #### Composition Root
