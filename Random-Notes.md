@@ -18,6 +18,7 @@
 * Keyboard shortcuts
   * Ctrl + , => navigate to (symbols)
   * Ctrl + D => Quick Watch
+  * Ctrl + F10 => Run to cursor
 * Debugging Tools
   * When seeing a variable tooltip, use the magnifying icon to select the right viewer for things like XML, etc.
   * "locals" window shows all local variables, "autos" window shows variables involved in the last executed line and the line about to run.
@@ -27,3 +28,5 @@
   * Break points
     * Conditional: Hangover the break point and select "settings", select "condition" to setup condition expression
     * Trace: Hangover the break point and select "settings", select "action" to setup what to do about context at this break point (such as log a bunch of variables)
+  * Run to cursor
+    * Place your cursor and run up to the line
