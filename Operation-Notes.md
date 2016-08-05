@@ -142,6 +142,9 @@
         * From this point on, you could simply refresh the page to load the updated APP.
     * Have node-js and npm ready in the development environment
     * Once checked out the project's source code, run npm install to install all dependencies from the package.json
+  * Initial code base setup
+    * Setup for eslint support
+      * https://medium.com/the-react-native-log/getting-eslint-right-in-react-native-bd27524cc77b#.5xu20ekp7
 * React Native Notes
   * Full documenation: https://facebook.github.io/react-native/docs/getting-started.html
   * Code is (mostly) cross-platform, but need per-platform configuration to package/build
