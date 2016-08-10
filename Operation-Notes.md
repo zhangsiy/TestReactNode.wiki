@@ -171,3 +171,5 @@
     * Pass a "mapStateToProp" function to "connect()" to map (interested portions of) the global state to "props" 
   * Requires "redux-thunk" to be able to use async actions.
     * See http://redux.js.org/docs/advanced/AsyncActions.html
+  * Use "fetch" to deal with networking
+    * https://facebook.github.io/react-native/docs/network.html
