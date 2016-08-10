@@ -142,6 +142,12 @@
         * From this point on, you could simply refresh the page to load the updated APP.
     * Have node-js and npm ready in the development environment
     * Once checked out the project's source code, run npm install to install all dependencies from the package.json
+    * Then you can load the project from within XDE
+      * If you run into errors about watchman, try below steps
+        * Have homebrew ready on your mac
+        * npm r -g watchman
+        * brew update && brew upgrade
+        * brew install watchman
   * Initial code base setup
     * Setup for eslint support
       * https://medium.com/the-react-native-log/getting-eslint-right-in-react-native-bd27524cc77b#.5xu20ekp7
@@ -157,3 +163,11 @@
   * To get current location
     * Use navigator.geolocation.getCurrentPosition
     * https://facebook.github.io/react-native/docs/geolocation.html
+* React + Redux Notes
+  * Use of 'react-redux' package
+    * Wrap the root node of the app with <Provider> tag, with the global store specified
+    * For every component needing access to store, do "export default connect()(Component)" to inject "dispatch" onto the "props"
+    * Pass a "mapDispatchToProp" function to "connect()" to map functions to dispatch actions onto "props"
+    * Pass a "mapStateToProp" function to "connect()" to map (interested portions of) the global state to "props" 
+  * Requires "redux-thunk" to be able to use async actions.
+    * See http://redux.js.org/docs/advanced/AsyncActions.html
