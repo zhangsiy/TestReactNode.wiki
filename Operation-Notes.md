@@ -12,6 +12,12 @@
 * Develop with VS Code on Linux/Mac
   * https://docs.asp.net/en/latest/tutorials/your-first-mac-aspnet.html
 
+### ASP.Net Core Development ###
+* Configure Swagger
+  * https://github.com/domaindrivendev/Ahoy for basic setup
+  * https://github.com/domaindrivendev/Ahoy/blob/master/test/WebSites/Basic/Startup.cs for configuration to use generated comment XML
+* 
+
 ### Asp.Net 5 with Auth0
 * [Auth0 Sample Project](https://github.com/auth0/auth0-aspnetcore/tree/master/examples) 
 
