@@ -16,7 +16,10 @@
 * Configure Swagger
   * https://github.com/domaindrivendev/Ahoy for basic setup
   * https://github.com/domaindrivendev/Ahoy/blob/master/test/WebSites/Basic/Startup.cs for configuration to use generated comment XML
-* 
+* Config NLog
+  * http://stackoverflow.com/questions/34679727/use-nlog-in-asp-net-5-application
+* Convert between Core and non Core
+  * Mostly just convert the project.json file.
 
 ### Asp.Net 5 with Auth0
 * [Auth0 Sample Project](https://github.com/auth0/auth0-aspnetcore/tree/master/examples) 
