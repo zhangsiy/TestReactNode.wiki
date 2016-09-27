@@ -24,6 +24,9 @@
 ### Asp.Net 5 with Auth0
 * [Auth0 Sample Project](https://github.com/auth0/auth0-aspnetcore/tree/master/examples) 
 
+### Deploy via ElasticBeanStalk
+* http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/dotnet-core-tutorial.html
+
 ### Deploy via Docker
 
 ### Hookup S3 storage
