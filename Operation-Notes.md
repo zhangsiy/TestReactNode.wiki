@@ -20,6 +20,9 @@
   * http://stackoverflow.com/questions/34679727/use-nlog-in-asp-net-5-application
 * Convert between Core and non Core
   * Mostly just convert the project.json file.
+* Use "appsettings.json" for custom application settings
+  * Use StartUp's DI hook to bind and provide the strong typed settings
+  * http://developer.telerik.com/featured/new-configuration-model-asp-net-core/
 
 ### Asp.Net 5 with Auth0
 * [Auth0 Sample Project](https://github.com/auth0/auth0-aspnetcore/tree/master/examples) 
