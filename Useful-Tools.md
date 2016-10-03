@@ -9,3 +9,4 @@
   * More details:
     * https://github.com/inconshreveable/ngrok/blob/master/docs/DEVELOPMENT.md
     * https://ngrok.com/docs
+* ngrok http 64477 -host-header="localhost:64477"
