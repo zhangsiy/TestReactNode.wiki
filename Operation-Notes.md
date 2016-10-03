@@ -41,14 +41,17 @@
 ### Hookup S3 storage
 
 ### Place CloudFront CDN
+* Make sure all the default TTL configurations make sense
+* Set origin to the Web Service's DNS
+* Use ngrok tool to expose local host to publish, and hook up CDN to that for quick debugging on things like cache control headers.
+
+### Setup search via ElasticSearch
+
+### Proxy to ElasticSearch from the Web API
 
 ### Setup ElastiCache 
 
 ### Spin up a AWS Lambda function
-
-### Setup search via ElasticSearch
-
-### Proxy to ElasticSearch via CloudFront
 
 ### Hookup Authentication via Auth0
 
