@@ -24,6 +24,11 @@
 * Use "appsettings.json" for custom application settings
   * Use StartUp's DI hook to bind and provide the strong typed settings
   * http://developer.telerik.com/featured/new-configuration-model-asp-net-core/
+* Setup cache control in responses
+  * https://docs.asp.net/en/latest/performance/caching/response.html
+  * Configure the "CacheProfile" lists in Startup's ConfigureServices' AddMvc
+  * Add attribute on Controllers and or Actions to use specified profiles
+    * [ResponseCache(CacheProfileName = "Default")]
 
 ### Asp.Net 5 with Auth0
 * [Auth0 Sample Project](https://github.com/auth0/auth0-aspnetcore/tree/master/examples) 
