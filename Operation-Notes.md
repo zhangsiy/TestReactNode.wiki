@@ -13,6 +13,7 @@
   * https://docs.asp.net/en/latest/tutorials/your-first-mac-aspnet.html
 
 ### ASP.Net Core Development ###
+* Ensure bower is installed
 * Configure Swagger
   * https://github.com/domaindrivendev/Ahoy for basic setup
   * https://github.com/domaindrivendev/Ahoy/blob/master/test/WebSites/Basic/Startup.cs for configuration to use generated comment XML
@@ -29,6 +30,11 @@
 
 ### Deploy via ElasticBeanStalk
 * http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/dotnet-core-tutorial.html
+  * dotnet publish -o output_folder
+  * Zip up the content of the publish_folder to xyz.zip
+  * Place a "aws-windows-deployment-manifest.json" file side by side with xyz.zip
+  * Zip up the 2 files into another abc.zip
+  * Use abc.zip for upload to deploy 
 
 ### Deploy via Docker
 
