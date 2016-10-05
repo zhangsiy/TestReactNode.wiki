@@ -53,6 +53,9 @@
 ### Setup search via ElasticSearch
 
 ### Proxy to ElasticSearch from the Web API
+* First you might want to guard the ElasticSearch Domain with IAM access control
+* With IAM key and secret text, could use the below package to create ES (NEST) client that signs every request with signature V4.
+  * https://github.com/bcuff/elasticsearch-net-aws  
 
 ### Setup ElastiCache 
 
