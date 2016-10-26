@@ -14,6 +14,9 @@
   * Not Microsoft project
   * Using C# to write Mobil Apps 
 
+### .Net ExecutionContext Vs. SynchronizationContext
+* https://blogs.msdn.microsoft.com/pfxteam/2012/06/15/executioncontext-vs-synchronizationcontext/
+
 ### SqlServer Clustered Vs. Non-clustered Index
 Quoted from MSDN
 > 
