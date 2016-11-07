@@ -58,6 +58,7 @@ Indexes are automatically maintained for a table or view whenever the table data
 #### IoT - Internet of Things
 * The internet of things (IoT) is the network of physical objects—devices, vehicles, buildings and other items—embedded with electronics, software, sensors, and network connectivity that enables these objects to collect and exchange data.
 
+### Security
 #### XSS
 * Cross-site scripting
   * The target site allows direct display/replay of user-entered contents on its pages
@@ -69,6 +70,9 @@ Indexes are automatically maintained for a table or view whenever the table data
 * https://jwt.io/introduction/ 
 * <img src="https://cdn.auth0.com/content/jwt/jwt-diagram.png" width="600">
 * Auth0 is based on JWT 
+
+#### OAuth 2.0
+* OAuth 2.0 is an open protocol to allow secure authorization in simple and standard method from web, mobile and desktop applications
 
 ### DDD (Domain Driven Design)
 #### Layers
