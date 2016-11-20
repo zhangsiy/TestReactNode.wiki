@@ -50,7 +50,11 @@
 * Setting up a docker repository on AWS EC2 Container Service
   * As simple as hopping on the dashboard just create it by giving a name
 * Setting up AWS CLI
-  * http://docs.aws.amazon.com/cli/latest/userguide/installing.html 
+  * http://docs.aws.amazon.com/cli/latest/userguide/installing.html
+* Build Docker Image
+  * use 'docker build -t <repo_name> -f <./path/to/Dockerfile>'. Run at root of the code package 
+* Follow AWS Container Service push commands to push to the repo created above
+  * This can be viewed on the AWS dashboard of your repo
 
 ### Hookup S3 storage
 
