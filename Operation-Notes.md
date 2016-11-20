@@ -41,7 +41,9 @@
   * Zip up the 2 files into another abc.zip
   * Use abc.zip for upload to deploy 
 
-### Deploy via Docker
+### Deploy via Docker (on AWS EC2 Container Service)
+* Setting up a docker repository on AWS EC2 Container Service
+  * As simple as hopping on the dashboard just create it by giving a name
 
 ### Hookup S3 storage
 
