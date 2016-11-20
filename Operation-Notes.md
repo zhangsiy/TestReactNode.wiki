@@ -55,6 +55,8 @@
   * use 'docker build -t <repo_name> -f <./path/to/Dockerfile>'. Run at root of the code package 
 * Follow AWS Container Service push commands to push to the repo created above
   * This can be viewed on the AWS dashboard of your repo
+* Now with the Docker image in the private AWS repo, proceed with configuring the cluster
+  * Full steps here: http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html
 
 ### Hookup S3 storage
 
