@@ -57,6 +57,7 @@
   * This can be viewed on the AWS dashboard of your repo
 * Now with the Docker image in the private AWS repo, proceed with configuring the cluster
   * Full steps here: http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html
+  * Another walk-through: https://aws.amazon.com/getting-started/tutorials/deploy-docker-containers/
 
 ### Hookup S3 storage
 
