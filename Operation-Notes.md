@@ -5,8 +5,9 @@
 
 ## <a name="net"></a>.Net
 ### ASP.Net Core running on Linux
-* In rc2, no more DNX and DNVM, and everything goes from the single tool set, .Net CLI.
+* In rc2 and beyond (RTM), no more DNX and DNVM, and everything goes from the single tool set, .Net CLI.
 * Self-host via [Kestrel](https://docs.asp.net/en/latest/fundamentals/servers.html#kestrel)
+  * But should have reverse proxy put in front. i.e. IIS or Nginx 
 * Install .Net Core
   * https://www.microsoft.com/net/core
 * Develop with VS Code on Linux/Mac
