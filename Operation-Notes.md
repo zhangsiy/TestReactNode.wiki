@@ -56,6 +56,8 @@
 * Follow AWS Container Service push commands to push to the repo created above
   * This can be viewed on the AWS dashboard of your repo
 * Now with the Docker image in the private AWS repo, proceed with configuring the cluster
+  * First setup "Tasks" about how to use what image(s)
+  * Then setup "Services" to run tasks defined.
   * Full steps here: http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html
   * Another walk-through: https://aws.amazon.com/getting-started/tutorials/deploy-docker-containers/
 
