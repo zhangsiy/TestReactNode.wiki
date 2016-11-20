@@ -7,7 +7,7 @@
 ### ASP.Net Core running on Linux
 * In rc2 and beyond (RTM), no more DNX and DNVM, and everything goes from the single tool set, .Net CLI.
 * Self-host via [Kestrel](https://docs.asp.net/en/latest/fundamentals/servers.html#kestrel)
-  * But should have reverse proxy put in front. i.e. IIS or Nginx 
+  * But should have reverse proxy put in front. i.e. IIS or Nginx nnm
 * Install .Net Core
   * https://www.microsoft.com/net/core
 * Develop with VS Code on Linux/Mac
@@ -43,8 +43,14 @@
   * Use abc.zip for upload to deploy 
 
 ### Deploy via Docker (on AWS EC2 Container Service)
+* Setup Docker 
+  * Ubuntu: https://docs.docker.com/engine/installation/linux/ubuntulinux/ 
+* Configure Docker for the project
+  * https://stormpath.com/blog/tutorial-deploy-asp-net-core-on-linux-with-docker 
 * Setting up a docker repository on AWS EC2 Container Service
   * As simple as hopping on the dashboard just create it by giving a name
+* Setting up AWS CLI
+  * http://docs.aws.amazon.com/cli/latest/userguide/installing.html 
 
 ### Hookup S3 storage
 
