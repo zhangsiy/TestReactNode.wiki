@@ -60,6 +60,8 @@
   * Then setup "Services" to run tasks defined.
   * Full steps here: http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html
   * Another walk-through: https://aws.amazon.com/getting-started/tutorials/deploy-docker-containers/
+  * Spin up EC2 Containter instances
+    * http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html
 
 ### Hookup S3 storage
 
