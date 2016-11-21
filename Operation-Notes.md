@@ -61,7 +61,10 @@
   * Full steps here: http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_GetStarted.html
   * Another walk-through: https://aws.amazon.com/getting-started/tutorials/deploy-docker-containers/
   * Spin up EC2 Containter instances
+    * Note have to find "ecs-optimized" AMIs from the "Community AMIs"
+    * Note have to setup an IAM role (can name "ecsInstanceRole"), with "AmazonEC2ContainerServiceforEC2Role" policy
     * http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html
+    * Also see http://stackoverflow.com/questions/36523282/aws-ecs-error-when-running-task-no-container-instances-were-found-in-your-clust
 
 ### Hookup S3 storage
 
