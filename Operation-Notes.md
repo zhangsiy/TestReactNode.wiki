@@ -63,6 +63,7 @@
   * Spin up EC2 Containter instances
     * Note have to find "ecs-optimized" AMIs from the "Community AMIs", and choose the AMI per the region you are in
     * Note have to setup an IAM role (can name "ecsInstanceRole"), with "AmazonEC2ContainerServiceforEC2Role" policy
+    * Note step 10 from the AWS documentation below, to setup "user data" to designate the target cluster by cluster name, or the system will be attached to "Default" cluster
     * http://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_container_instance.html
     * Also see http://stackoverflow.com/questions/36523282/aws-ecs-error-when-running-task-no-container-instances-were-found-in-your-clust
 
