@@ -10,3 +10,10 @@
     * https://github.com/inconshreveable/ngrok/blob/master/docs/DEVELOPMENT.md
     * https://ngrok.com/docs
 * ngrok http 64477 -host-header="localhost:64477"
+
+
+## File Management
+
+### .Net ZipArchive
+* Allows creating in memory stream to represent ZIPs of files
+  * http://stackoverflow.com/questions/17232414/creating-a-zip-archive-in-memory-using-system-io-compression 
