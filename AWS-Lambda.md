@@ -51,5 +51,19 @@
 * Have the Lambda function to convert how requests and responses are represented between API Gateways and ASP.Net Core
 * "Amazon.Lambda.AspNetCoreServer" Nuget Package
 
+#### Operations
+* Make normal Web API .Net Core project
+  * Only change is to replace the entry point of the program: Main function
+* Add dependency to "Amazon.Lambda.AspNetCoreServer" Nuget Package
+* Add a new class "LambdaFunction" to extend "APIGatewayProxyFunction"
+  * Init function to take the non-iis specific part of the host building
+  * and `.UseAPIGateway()`  
+* Then needs to add "Amazon.Lambda.Tools" dependency as type "build" to allow AWS to know this is intended for Lambda deployment
+* Also add "Amazon.Lambda.Tools" to "tools" section
+* Now this can be published to Lambda
+* Then need to add API Gateway as the front-end, using the Serverless-Template
+  * Add the template
+  * Put in the Lambda function handler
+
 ### Resources
 * https://www.youtube.com/watch?v=Ymn6WGCSjE4
