@@ -29,8 +29,16 @@
   * Versioning
   * Monitoring
 
-#### Start a Project
+#### Project with Visual Studio
 * VS AWS toolkit has templates
+* VS support upload to Lambda directly
+* Can also manage the expected environment variables and all knobs in VS, too.
+
+#### Project with Command line
+* Use Yeoman to generate project template
+  * `npm install -g yo`
+  * `npm install -g generator-aws-lambda-dotnet`
+  * `yo aws-lambda-dotnet`
 
 ### Resources
 * https://www.youtube.com/watch?v=Ymn6WGCSjE4
