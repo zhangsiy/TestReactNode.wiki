@@ -39,6 +39,8 @@
   * `npm install -g yo`
   * `npm install -g generator-aws-lambda-dotnet`
   * `yo aws-lambda-dotnet`
+* Use package restore to get AWS toolkit package
+* `dotnet lambda <command> <args>`
 
 ### Resources
 * https://www.youtube.com/watch?v=Ymn6WGCSjE4
