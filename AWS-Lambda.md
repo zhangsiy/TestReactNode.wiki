@@ -19,3 +19,12 @@
   * `public void FunctionHanlder()`
   * `public void FunctionHandler(S3Event event)`
 * Can take optional ILambdaContext
+* must be async, returns a Task
+* No generic functions: no IDictionary<T> MyFunction()
+* Function executes in response to events: S3, Kenisis, SNS, etc.
+
+#### Invocation
+* API Gateway
+  * Authentication
+  * Versioning
+  * Monitoring
