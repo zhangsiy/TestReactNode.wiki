@@ -11,3 +11,11 @@
 * How?
   * Use Core CLI to publish to a folder
   * Zip up and upload to AWS 
+
+#### Funcitons
+* Can be static or instance method
+  * Must have a default constructor for instance method
+* Can take 0 or 1 params
+  * `public void FunctionHanlder()`
+  * `public void FunctionHandler(S3Event event)`
+* Can take optional ILambdaContext
