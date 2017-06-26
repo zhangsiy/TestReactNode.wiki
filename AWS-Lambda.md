@@ -28,3 +28,9 @@
   * Authentication
   * Versioning
   * Monitoring
+
+#### Start a Project
+* VS AWS toolkit has templates
+
+### Resources
+* https://www.youtube.com/watch?v=Ymn6WGCSjE4
