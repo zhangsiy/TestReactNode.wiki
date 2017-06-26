@@ -42,5 +42,14 @@
 * Use package restore to get AWS toolkit package
 * `dotnet lambda <command> <args>`
 
+### Serverless Application
+* Use serverless template to specify all the configurations needed
+  * also specifies the configurations of the functions
+
+### Further Integration with Web API
+* AWS API Gateway Proxy Integration to foward all requests to a Lambda Function
+* Have the Lambda function to convert how requests and responses are represented between API Gateways and ASP.Net Core
+* "Amazon.Lambda.AspNetCoreServer" Nuget Package
+
 ### Resources
 * https://www.youtube.com/watch?v=Ymn6WGCSjE4
