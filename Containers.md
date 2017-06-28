@@ -36,3 +36,7 @@
   * Windows Containers: Share the Kernel of the host
   * Hyper-V Containers: Runs Containers inside Hyper-V VMs
     * Require the host to have the role of Hyper-V
+
+#### Setup for .Net Framework Apps
+* Pull Docker image that has Windows Server Core 2016 and .Net Framework latest
+  * `docker pull microsoft/dotnet-framework`
