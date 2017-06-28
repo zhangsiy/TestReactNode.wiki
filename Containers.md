@@ -32,3 +32,7 @@
 * Windows containers use 1 of 2 types of OS base
   * Server Core
   * Nano Server
+* Have 2 types
+  * Windows Containers: Share the Kernel of the host
+  * Hyper-V Containers: Runs Containers inside Hyper-V VMs
+    * Require the host to have the role of Hyper-V
