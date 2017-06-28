@@ -5,10 +5,21 @@
   * The host machine/VM that hosts the container (Docker) engine daemon
 * Container engine
   * Docker engine/daemon
+  * Docker Engine provides REST API for the client to work with
 * Container
   * The running instance facilitated by the engine
 * Container image
   * The copy of asset runs in containers
+* Container OS Image
+  * The base tier of the container image
+  * The optimized/stripped down version of the OS
+* Container Client
+  * Docker Client
+  * Provides client access to manage containers. E.g. CLI.
+  * Hits the REST API the engine exposes to do all these
+* Container Registry
+  * Central repository of images where can be pushed into and pulled down from
+  * Can use owns or can use providers. Docker's default is "Docker Hub"
 
 ### Windows Containers
 * Supported in Windows 10 with anniversary updates 
