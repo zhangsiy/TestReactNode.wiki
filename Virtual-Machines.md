@@ -1,9 +1,29 @@
 ### Virtual Box
 
+Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, hence cannot do Windows Docker Container in VMs.
+
 #### Windows 10 Setup
+
 * Spin up a VM with Windows 10 the normal way
 * Install the VirtualBox Guest additions
   * On VB menu, Devices -> Insert Guest Additions Disk
   * Go to My Computer and double click on the simulated disk to run
   * Reboot and log into Windows
 * Now the screen should be full-sized with in a few seconds
+
+### VMWare Workstation Player
+
+* Spin up a Windows 10 guest the normal way, make sure you have at least
+  * 2 cores
+  * 4GB RAM
+* Install VMWare tool
+  * "D:\setup.exe" (assuming D is the drive letter mounted on the VM)
+* Configure the VM to support nested Virtualization
+  * turn off the guest
+  * go to settings
+  * Go to processors
+  * For mode dropdown select vt-x and ept
+  * Check the box
+* Start the guest
+* Go to control panel -> programs -> turn on windows features -> make sure Hyper-V and its sub components are checked
+* After restart then Docker should be ready to get installed and used.
