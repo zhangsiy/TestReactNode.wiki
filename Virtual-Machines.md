@@ -37,3 +37,4 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
 * Install packages
   * cinst git
   * cinst dotnetcore-sdk --version 1.1.1.20170508
+  * cinst nodejs --version 8.1.2
