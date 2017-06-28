@@ -30,6 +30,7 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
 
 ### Common Setup
 * Install Docker
+  * Once docker engine able to start, right click the docker icon in the task tray, and select "Switch to Windows Container"
 * Install Chocolatey
   * Open Powershell with admin rights
   * `Set-ExecutionPolicy Bypass`
