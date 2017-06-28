@@ -18,8 +18,11 @@
   * Provides client access to manage containers. E.g. CLI.
   * Hits the REST API the engine exposes to do all these
 * Container Registry
-  * Central repository of images where can be pushed into and pulled down from
+  * Central authority storage of images where can be pushed into and pulled down from
   * Can use owns or can use providers. Docker's default is "Docker Hub"
+* Container Repository
+  * Like "sub folder" inside Container Registry
+  * To organize the images
 
 ### Windows Containers
 * Supported in Windows 10 with anniversary updates 
