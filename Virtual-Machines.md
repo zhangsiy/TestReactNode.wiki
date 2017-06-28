@@ -36,3 +36,4 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
   * `iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
 * Install packages
   * cinst git
+  * cinst dotnetcore-sdk --version 1.1.1.20170508
