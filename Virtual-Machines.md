@@ -27,3 +27,12 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
 * Start the guest
 * Go to control panel -> programs -> turn on windows features -> make sure Hyper-V and its sub components are checked
 * After restart then Docker should be ready to get installed and used.
+
+### Common Setup
+* Install Docker
+* Install Chocolatey
+  * Open Powershell with admin rights
+  * `Set-ExecutionPolicy Bypass`
+  * `iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
+* Install packages
+  * cinst git
