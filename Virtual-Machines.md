@@ -34,7 +34,9 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
   * Open Powershell with admin rights
   * `Set-ExecutionPolicy Bypass`
   * `iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
-* Install packages
+* Install chocolatey packages
   * cinst git
   * cinst dotnetcore-sdk --version 1.1.1.20170508
   * cinst nodejs --version 8.1.2
+* Install npm packages
+  * npm install gulp --global
