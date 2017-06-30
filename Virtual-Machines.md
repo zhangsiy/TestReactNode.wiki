@@ -39,6 +39,7 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
   * cinst git
   * cinst dotnetcore-sdk --version 1.1.1.20170508
   * cinst nodejs --version 8.1.2
+  * cinst notepadplusplus
 * Install npm packages
   * npm install gulp --global
 * install Visual Studio 2017, with below workloads at the least
