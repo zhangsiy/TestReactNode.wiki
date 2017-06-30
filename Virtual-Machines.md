@@ -41,3 +41,8 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
   * cinst nodejs --version 8.1.2
 * Install npm packages
   * npm install gulp --global
+* install Visual Studio 2017, with below workloads at the least
+  * .Net Desktop Development
+  * ASP.Net and Web development
+  * Node.js Development
+  * .Net Core Cross Platform Development
