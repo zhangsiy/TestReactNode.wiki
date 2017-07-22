@@ -59,3 +59,10 @@
     * `COPY ./websrc C:/inetpub/wwwroot`
   * `CMD`: Sets a command or process that will run each time a container is run from the image
     * `CMD ["powershell"]`
+
+### Notes
+
+* Problem with mounted volume from host folder
+  * Docker achieves this with symbolic link. Some program would try to trace to the upstream of the link, and falsely looking for the folder "C:\ContainerMappedDirectory", which lives on the host, and hence would yield folder not found problems.
+  * An example is "npm install".
+  * Hence this makes it difficult to mount more than the pure code folder for quick development time build/run, without rebuilding images every time.
