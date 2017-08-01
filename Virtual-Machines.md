@@ -36,10 +36,11 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
   * `Set-ExecutionPolicy Bypass`
   * `iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
 * Install chocolatey packages
-  * cinst git
-  * cinst dotnetcore-sdk --version 1.1.1.20170508
-  * cinst nodejs --version 8.1.2
-  * cinst notepadplusplus
+  * choco install -y git
+  * choco install -y dotnetcore-sdk --version 1.1.1.20170508
+  * choco install -y nodejs --version 8.1.2
+  * choco install -y notepadplusplus
+  * choco install -y awscli
 * Install npm packages
   * npm install gulp --global
 * install Visual Studio 2017, with below workloads at the least
