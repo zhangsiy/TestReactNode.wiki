@@ -48,3 +48,4 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
   * ASP.Net and Web development
   * Node.js Development
   * .Net Core Cross Platform Development
+* Run `aws configure` to setup AWS CLI with right credentials and region
