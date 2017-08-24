@@ -41,6 +41,7 @@ Note!: VirtualBox does not support nested virtualization, at least for Hyper-V, 
   * choco install -y nodejs --version 8.1.2
   * choco install -y notepadplusplus
   * choco install -y awscli
+  * choco install -y terraform
 * Install npm packages
   * npm install gulp --global
 * install Visual Studio 2017, with below workloads at the least
