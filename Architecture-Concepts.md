@@ -8,4 +8,5 @@
   * Publish library: Bad idea. Prime source of coupling. Locked on language/tech choice.
   * Spinning up new micro service: Better idea. Need to justify based on DDD whether there is a need of such notion in domain.
   * Bring orchestrations up: where appropriate based on DDD and not specific client/front-end needs. So that logic in first tier API for orchestration and data aggregation can be reduced. 
+* Reference: [Sam Newman's Blog](https://samnewman.io/patterns/architectural/bff/)
  
