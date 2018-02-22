@@ -1,4 +1,4 @@
-=== Cache Techniques
+### Cache Techniques
 There are three main caching techniques that can be deployed, each with their own pros and cons.
 
 * Write-through cache directs write I/O onto cache and through to underlying permanent storage before confirming I/O completion to the host. This ensures data updates are safely stored on, for example, a shared storage array, but has the disadvantage that I/O still experiences latency based on writing to that storage. Write-through cache is good for applications that write and then re-read data frequently as data is stored in cache and results in low read latency.
