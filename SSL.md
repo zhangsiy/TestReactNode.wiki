@@ -11,6 +11,9 @@
     * Go to corresponding (Application)Load Balancer
     * Under listeners, add one for HTTPS
     * Select the previously created certificate.
+    * Add rule to forward to the corresponding Target Group
+    * Go to corresponding Target Group
+    * Add an inbound rule for HTTPs and port 443
 * Deploy to Static Website Hosted via S3
   * Seems that you have to create a CloudFront distribution for it, and deploy certificate for the CF distribution.
 
