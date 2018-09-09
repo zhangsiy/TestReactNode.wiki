@@ -19,8 +19,8 @@
 
 ## Notes
 
-* Certificates only cover 1 level of sub-domain.
-  * E.g. abc.com and *.abc.com, but it does not cover "x.y.abc.com"
-  * In that case you'll have to create multiple certficates
+* Wildcards can only cover 1 level of sub-domain.
+  * E.g. abc.com and *.abc.com, but "*.*.abc.com" is not allowed
+  * In that case just add more domains to the certificate. i.e. add both "*.abc.com" and "*.first.abc.com"
 
 
