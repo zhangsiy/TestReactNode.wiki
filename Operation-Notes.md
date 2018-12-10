@@ -117,6 +117,15 @@
   * icacls.exe $path /GRANT:R "$($env:USERNAME):(R)"
   * icacls.exe $path /inheritance:r
 * Now should be able to SSH
+* Setup Python
+  * sudo apt-get update
+  * sudo apt-get install python3.7
+  * sudo apt install python-pip
+* Setup Virtual Env
+  * virtualenv venv
+  * source venv/bin/activate
+* Setup locust in virtual env
+  * pip install locustio
 
 ### AWS CLI
 * Require Python and pip
