@@ -106,6 +106,18 @@
 *** 
 
 ## <a name="aws"></a>AWS
+
+### EC2
+* Setup instance on Console
+* Download pem key file
+* Associate a public IP to the instance
+* Change permission of the key file
+  * $path = ".\[KEY_FILE_NAME.pem]"
+  * icacls.exe $path /reset
+  * icacls.exe $path /GRANT:R "$($env:USERNAME):(R)"
+  * icacls.exe $path /inheritance:r
+* Now should be able to SSH
+
 ### AWS CLI
 * Require Python and pip
 * "aws configuration" setup user credential and region
