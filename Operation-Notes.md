@@ -107,7 +107,7 @@
 
 ## <a name="aws"></a>AWS
 
-### EC2
+### EC2 for Locust
 * Setup instance on Console
 * Download pem key file
 * Associate a public IP to the instance
@@ -126,6 +126,8 @@
   * source venv/bin/activate
 * Setup locust in virtual env
   * pip install locustio
+* Expose port (8089) for Locust dashboard
+  * Edit security group's outbound rule to add a Custom TCP rule for the port
 
 ### AWS CLI
 * Require Python and pip
