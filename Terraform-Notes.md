@@ -23,8 +23,11 @@
 
 ### Move resources from one state to another
 * Generally follow the steps from the below SO link, where we download remote states via "state pull" and then operate on the resources via "state mv". Finally upload the states via "state push"
-* Also note to make sure you use the proper version of terraform executable.
-  * If state was produced with an incompatible version of terraform to what you have locally, this is a problem.
+* Important notes before proceeding
+  * Make sure you use the proper version of terraform executable.
+    * If state was produced with an incompatible version of terraform to what you have locally, this is a problem.
+  * For Windows, use console and not Powershell. 
+    * Powershell results in malformed state files when using "state pull"
 * First go to remote backend, and make sure the state files have proper backups
 * Download states, for both the "source" and "destination" projects 
   * Go to the local repository
