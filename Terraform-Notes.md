@@ -1,4 +1,4 @@
-=== General ===
+## General
 
 * Terraform: The infrastructure bootstrapping and initialization tool
 * Packer: The machine image build system
@@ -9,7 +9,7 @@
 * Q: What would happen if someone edited the terraform specification after the fact of the initial "apply"? 
   * A: Terraform generates a state file after application. It can compute delta of the declarations on top of a given state file, to generate the plan for the next application. Hence, this state file is very important to keep safe and accessible if incremental infrastructure changes are to be committed.  
 
-=== Operational ===
+## Operational
 * Use Gulp to manage the logistics for TF invocations, this can include but not limited to
   * Retrieval of AWS secrets from some safe place
   * Setup Environment variables
@@ -21,6 +21,20 @@
 * Apply TF
   * If review of the plan is good, apply it.
 
-=== Helpful Links ===
+### Move resources from one state to another
+* Generally follow the steps from the below SO link, where we download remote states via "state pull" and then operate on the resources via "state mv". Finally upload the states via "state push"
+* Also note to make sure you use the proper version of terraform executable.
+  * If state was produced with an incompatible version of terraform to what you have locally, this is a problem.
+* First go to remote backend, and make sure the state files have proper backups
+* Download states, for both the "source" and "destination" projects 
+  * Go to the local repository
+  * Ensure terraform is properly initialized to track the corresponding remote state. (E.g. if you track different environments via different paths in the S3 bucket)
+  * Run "terraform state pull > {env}.tfstate"
+* Perform the resource movements
+  * Run "terraform state mv -state={path-to-source-state} -state-out={path-to-dest-state} {resource-id} {resource-id}"
+* 
+
+
+## Helpful Links
 * https://blog.gruntwork.io/an-introduction-to-terraform-f17df9c6d180
 * https://www.terraform.io/intro/getting-started/install.html
