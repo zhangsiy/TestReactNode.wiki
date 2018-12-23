@@ -35,8 +35,10 @@
   * Run "terraform state pull > {env}.tfstate"
 * Perform the resource movements
   * Run "terraform state mv -state={path-to-source-state} -state-out={path-to-dest-state} {resource-id} {resource-id}"
-* 
-
+* Upload the updated states of both source and destination
+  * Run "terraform state push {state path}"
+* Update terraform files to match the updated state allocation
+* Test by running "terraform plan" and expect to see "no infrastructure changes detected" 
 
 ## Helpful Links
 * https://blog.gruntwork.io/an-introduction-to-terraform-f17df9c6d180
