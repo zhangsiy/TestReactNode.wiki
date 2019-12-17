@@ -16,3 +16,7 @@
 * Spin up a container with the proper name and port exposed
   * `docker run -d --name <redis_instance_name> -p 6379:6379 redis`
 * Connect to the cluster via "localhost:6379"  
+
+### .Net Core Usage
+* Use the Nuget package from StackExchange for Redis Client
+  * https://stackexchange.github.io/StackExchange.Redis/Basics.html
