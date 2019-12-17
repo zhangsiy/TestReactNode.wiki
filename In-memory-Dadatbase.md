@@ -9,6 +9,10 @@
 
 ### Setup Redis for local development
 * `docker pull` the redis image from the official site
+* Test Redis CLI
+  * `npm install -g redis-cli` to install
+  * `rdcli -p 6379` to connect
+  * `PING` expect to see response "PONG"
 * Spin up a container with the proper name and port exposed
   * `docker run -d --name <redis_instance_name> -p 6379:6379 redis`
 * Connect to the cluster via "localhost:6379"  
