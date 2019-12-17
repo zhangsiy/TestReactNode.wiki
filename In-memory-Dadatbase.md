@@ -20,3 +20,4 @@
 ### .Net Core Usage
 * Use the Nuget package from StackExchange for Redis Client
   * https://stackexchange.github.io/StackExchange.Redis/Basics.html
+  * This is a good [blog tutorial](https://garywoodfine.com/why-when-and-how-to-use-redis-in-asp-net-mvc-core/)
