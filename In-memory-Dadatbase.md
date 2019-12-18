@@ -21,3 +21,5 @@
 * Use the Nuget package from StackExchange for Redis Client
   * https://stackexchange.github.io/StackExchange.Redis/Basics.html
   * This is a good [blog tutorial](https://garywoodfine.com/why-when-and-how-to-use-redis-in-asp-net-mvc-core/)
+* Ensure the ElastiCache cluster's security group opens inbound rules to the caller
+  * This could well be a rule to open to all TCP, given that the IP is private to VPC
